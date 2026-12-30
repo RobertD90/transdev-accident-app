@@ -1,0 +1,7968 @@
+[
+  {
+    "page": 1,
+    "rect": [
+      108.66,
+      54.76,
+      244.33,
+      73.33
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      347.83,
+      55.12,
+      485.24,
+      73.81
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.54,
+      139.79,
+      100.99,
+      152.28
+    ],
+    "label": "1. Necessary assistance called for as needed (911) and injuries documented",
+    "key": "checklist_01",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.42,
+      152.33,
+      101.11,
+      164.75
+    ],
+    "label": "1. Sup and/or Mgr respond to the scene and secure the scene to prevent any futher accidents/assist Operator",
+    "key": "checklist_02",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.42,
+      164.36,
+      101.11,
+      176.68
+    ],
+    "label": "1. Driver begins collecting data at scene/Supervisor and driver complete \"Operator Incident Report\"",
+    "key": "checklist_03",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.42,
+      176.96,
+      101.11,
+      189.36
+    ],
+    "label": "1. Passengers transportation arranged to cover the trip",
+    "key": "checklist_04",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.41,
+      189.14,
+      101.12,
+      201.7
+    ],
+    "label": "1. Ambulance company/provider and unit documented",
+    "key": "checklist_05",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.4,
+      201.7,
+      101.13,
+      214.12
+    ],
+    "label": "1. Critical Incident? Escalation phone calls to RSM, RVP, GM required? Make calls as needed",
+    "key": "checklist_06",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.38,
+      213.86,
+      101.15,
+      226.34
+    ],
+    "label": "1. Destination hospital for injured is documented",
+    "key": "checklist_07",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.63,
+      225.94,
+      100.9,
+      238.47
+    ],
+    "label": "1. \"Medical Transport Refusal Form(s)\" completed if applicable",
+    "key": "checklist_08",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.45,
+      238.5,
+      101.08,
+      250.87
+    ],
+    "label": "1. Police Department, officers name, Incident number documented",
+    "key": "checklist_09",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.43,
+      251.19,
+      101.1,
+      263.59
+    ],
+    "label": "1. Tow truck called (if necessary). Record towing company name",
+    "key": "checklist_10",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.44,
+      263.65,
+      101.09,
+      276.07
+    ],
+    "label": "1. Maintenace Dept notified if Transdev Vehicle is towed",
+    "key": "checklist_11",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.4,
+      276.34,
+      101.13,
+      288.77
+    ],
+    "label": "1. Witness \"Courtesy Cards\" collected",
+    "key": "checklist_12",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.38,
+      288.83,
+      101.15,
+      301.28
+    ],
+    "label": "1. Photos of other vehicle and its damage taken",
+    "key": "checklist_13",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.36,
+      300.9,
+      101.16,
+      313.32
+    ],
+    "label": "1. Photos of Transdev vehicle and its damage taken (all sides and at a distance)",
+    "key": "checklist_14",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.4,
+      312.27,
+      101.13,
+      324.74
+    ],
+    "label": "1. Photos of accident area & traffic controls, streets taken (see Photo Checklist)",
+    "key": "checklist_15",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.43,
+      324.72,
+      101.1,
+      337.19
+    ],
+    "label": "1. Note if Media is present at the scene. If yes, record name",
+    "key": "checklist_16",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.45,
+      336.98,
+      101.07,
+      349.47
+    ],
+    "label": "1. Critical Incident Notification Form completed if required? Send to RSM",
+    "key": "checklist_17",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.45,
+      349.07,
+      101.07,
+      361.56
+    ],
+    "label": "1. Supervisor/Operator completed Accident Information Worksheet",
+    "key": "checklist_18",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.43,
+      361.32,
+      101.1,
+      373.76
+    ],
+    "label": "1. FMCSA/FTA Post Accident Decision Maker completed to determine if Post Accident Testing required",
+    "key": "checklist_19",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.45,
+      373.54,
+      101.08,
+      386.01
+    ],
+    "label": "1. Operator taken for Post Accident testing if applicable",
+    "key": "checklist_20",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.76,
+      386.68,
+      100.76,
+      399.1
+    ],
+    "label": "1. Complete Incident Report form in preperation for Webrisk Input",
+    "key": "checklist_21",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.41,
+      399.56,
+      101.12,
+      412.16
+    ],
+    "label": "1. Initial report filled out and reported into Webrisk (Within 24 hrs)",
+    "key": "checklist_22",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.43,
+      439.01,
+      101.1,
+      451.32
+    ],
+    "label": "1. OSHA Decision Tree and determine if OSHA Recordable and/or Reportable Employee Injury: Employee to call Triage",
+    "key": "checklist_23",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.48,
+      451.39,
+      101.05,
+      463.88
+    ],
+    "label": "1. Nurse Hotline @ 888-836-5426",
+    "key": "checklist_24",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.45,
+      463.68,
+      101.07,
+      476.17
+    ],
+    "label": "1. Vehicle Collison: Review FTA/FMCSA criteria for \"Recordable Accident\" - Record on log if required DriveCam clips",
+    "key": "checklist_25",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.5,
+      475.81,
+      101.03,
+      488.14
+    ],
+    "label": "1. obtained and saved - Upload to Vehicle Event and save in Teams Folder",
+    "key": "checklist_26",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.55,
+      488.38,
+      100.98,
+      500.94
+    ],
+    "label": "1. Photos of accident area/traffic controls/damage vehicles - Upload to Vehicle Event",
+    "key": "checklist_27",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.53,
+      500.57,
+      101.0,
+      513.01
+    ],
+    "label": "1. Damage Estimate process started for Subrogation needs (Maintenance)",
+    "key": "checklist_28",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.53,
+      512.86,
+      101.0,
+      525.25
+    ],
+    "label": "1. Damage Estimate for Transdev completed - Upload to Vehicle Event",
+    "key": "checklist_29",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.49,
+      525.27,
+      101.04,
+      537.72
+    ],
+    "label": "1. Additional documents (driver statement, witness statements, etc.) Upload to Vehicle Event",
+    "key": "checklist_30",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.55,
+      537.27,
+      100.97,
+      549.85
+    ],
+    "label": "1. Police Report obtained - Upload to Vehicle Event",
+    "key": "checklist_31",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.49,
+      550.07,
+      101.04,
+      562.37
+    ],
+    "label": "1. Notify Client of accidents/injuries as required by Contracts",
+    "key": "checklist_32",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.52,
+      561.99,
+      101.01,
+      574.52
+    ],
+    "label": "1. Using the \"Guide to Determining Preventability of Accidents\" determine if P on NP",
+    "key": "checklist_33",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.55,
+      574.76,
+      100.97,
+      587.14
+    ],
+    "label": "1. Complete the \"Remedial Action Assessment Form\"",
+    "key": "checklist_34",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.52,
+      586.74,
+      101.01,
+      599.32
+    ],
+    "label": "1. Review Driver coaching and accident history. Disciplinary action to be taken?",
+    "key": "checklist_35",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.56,
+      599.74,
+      100.96,
+      612.04
+    ],
+    "label": "1. Driver re-training scheduled if applicable",
+    "key": "checklist_36",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      66.64,
+      612.15,
+      100.89,
+      624.65
+    ],
+    "label": "1. Driver re-training completed - when done update Event in WebRisk",
+    "key": "checklist_37",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      278.4,
+      629.23,
+      456.33,
+      651.23
+    ],
+    "label": "Location Safety / General Manager printed",
+    "key": "locationManager",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      277.96,
+      654.54,
+      455.89,
+      676.54
+    ],
+    "label": "Location Safety / General Manager signature",
+    "key": "managerSignature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      403.37,
+      57.52,
+      534.52,
+      78.11
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      144.82,
+      62.69,
+      239.84,
+      83.86
+    ],
+    "label": "Location / division name",
+    "key": "division",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      403.37,
+      85.33,
+      534.52,
+      103.79
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.69,
+      85.38,
+      238.96,
+      105.33
+    ],
+    "label": "Location number",
+    "key": "locationNumber",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      403.37,
+      147.61,
+      534.52,
+      163.28
+    ],
+    "label": "Towing company",
+    "key": "tow",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.52,
+      148.13,
+      275.62,
+      164.07
+    ],
+    "label": "Ambulance provider",
+    "key": "ambulance",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      403.37,
+      166.15,
+      534.52,
+      181.83
+    ],
+    "label": "Towing phone",
+    "key": "towPhone",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.52,
+      166.68,
+      275.62,
+      182.61
+    ],
+    "label": "Ambulance phone",
+    "key": "ambulancePhone",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.52,
+      184.7,
+      275.62,
+      200.64
+    ],
+    "label": "Number transported",
+    "key": "transported",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      403.37,
+      184.96,
+      534.52,
+      200.64
+    ],
+    "label": "Vehicles taken to",
+    "key": "towDestination",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.52,
+      203.25,
+      275.62,
+      219.19
+    ],
+    "label": "Hospital taken to",
+    "key": "hospital",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.52,
+      297.04,
+      275.62,
+      312.98
+    ],
+    "label": "Police agency",
+    "key": "policeAgency",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      402.85,
+      297.04,
+      535.04,
+      313.24
+    ],
+    "label": "Media name",
+    "key": "mediaName",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.52,
+      314.81,
+      275.62,
+      330.74
+    ],
+    "label": "Officer name",
+    "key": "officer",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      403.11,
+      315.59,
+      536.09,
+      331.79
+    ],
+    "label": "TV channel",
+    "key": "mediaChannel",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      145.52,
+      333.36,
+      275.62,
+      349.29
+    ],
+    "label": "Badge number",
+    "key": "badge",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 2,
+    "rect": [
+      61.13,
+      372.72,
+      564.56,
+      735.33
+    ],
+    "label": "Additional notes",
+    "key": "additionalNotes",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      261.52,
+      117.84,
+      281.62,
+      133.17
+    ],
+    "label": "Video",
+    "key": "p3_58",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.2,
+      118.69,
+      177.92,
+      132.38
+    ],
+    "label": "Camera still",
+    "key": "p3_59",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.35,
+      162.15,
+      280.92,
+      176.05
+    ],
+    "label": "Look back 100 ft",
+    "key": "p3_60",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.25,
+      162.41,
+      177.79,
+      176.1
+    ],
+    "label": "Approach 100 ft",
+    "key": "p3_61",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.35,
+      181.36,
+      280.78,
+      196.96
+    ],
+    "label": "Vegetation",
+    "key": "p3_62",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.2,
+      182.27,
+      177.76,
+      196.67
+    ],
+    "label": "Surrounding building",
+    "key": "p3_63",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.4,
+      205.78,
+      280.81,
+      219.53
+    ],
+    "label": "Overview (right)",
+    "key": "p3_64",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.25,
+      205.87,
+      177.92,
+      219.45
+    ],
+    "label": "Overview (left)",
+    "key": "p3_65",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.25,
+      249.44,
+      177.76,
+      263.24
+    ],
+    "label": "Point of injury",
+    "key": "p3_66",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.29,
+      249.51,
+      280.73,
+      263.04
+    ],
+    "label": "Entry / exit",
+    "key": "p3_67",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.29,
+      263.89,
+      280.73,
+      277.53
+    ],
+    "label": "IV CS front",
+    "key": "p3_68",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.31,
+      263.98,
+      177.87,
+      277.67
+    ],
+    "label": "IV RS front",
+    "key": "p3_69",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.36,
+      278.47,
+      177.82,
+      292.05
+    ],
+    "label": "IV RS rear",
+    "key": "p3_70",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.45,
+      278.49,
+      280.73,
+      292.29
+    ],
+    "label": "IV CS rear",
+    "key": "p3_71",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.27,
+      322.0,
+      177.75,
+      335.71
+    ],
+    "label": "IV interior cab",
+    "key": "p3_72",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.36,
+      322.04,
+      280.76,
+      335.67
+    ],
+    "label": "IV interior coach",
+    "key": "p3_73",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.36,
+      336.51,
+      280.76,
+      350.22
+    ],
+    "label": "OV CS front",
+    "key": "p3_74",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.31,
+      336.58,
+      177.82,
+      350.22
+    ],
+    "label": "OV RS front",
+    "key": "p3_75",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      163.31,
+      351.09,
+      177.75,
+      364.76
+    ],
+    "label": "OV RS rear",
+    "key": "p3_76",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      262.36,
+      351.09,
+      280.8,
+      364.65
+    ],
+    "label": "OV CS rear",
+    "key": "p3_77",
+    "kind": "status",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      104.29,
+      368.44,
+      175.42,
+      390.4
+    ],
+    "label": "Longitude",
+    "key": "longitude",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 3,
+    "rect": [
+      226.76,
+      368.73,
+      302.55,
+      390.55
+    ],
+    "label": "Latitude",
+    "key": "latitude",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      506.27,
+      228.35,
+      590.69,
+      253.85
+    ],
+    "label": "Date of birth",
+    "key": "dob",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      21.86,
+      228.92,
+      146.82,
+      254.55
+    ],
+    "label": "Bus / vehicle number",
+    "key": "bus",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      146.86,
+      229.28,
+      387.96,
+      254.46
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      390.31,
+      229.3,
+      480.01,
+      253.76
+    ],
+    "label": "Date of hire",
+    "key": "hire",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      20.64,
+      264.81,
+      145.81,
+      297.83
+    ],
+    "label": "Route number",
+    "key": "route",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      145.69,
+      265.28,
+      590.43,
+      297.96
+    ],
+    "label": "Incident location",
+    "key": "location",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      330.68,
+      298.6,
+      356.56,
+      322.34
+    ],
+    "label": "Incident type",
+    "key": "incidentType",
+    "kind": "radio",
+    "group": "incidentType",
+    "opt": "Employee injury"
+  },
+  {
+    "page": 6,
+    "rect": [
+      479.72,
+      299.19,
+      505.6,
+      322.94
+    ],
+    "label": "Incident type",
+    "key": "incidentType",
+    "kind": "radio",
+    "group": "incidentType",
+    "opt": "Other"
+  },
+  {
+    "page": 6,
+    "rect": [
+      21.03,
+      310.79,
+      116.12,
+      348.32
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      121.83,
+      311.32,
+      219.71,
+      348.31
+    ],
+    "label": "Reported date / time",
+    "key": "reported",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      228.65,
+      321.7,
+      254.53,
+      345.44
+    ],
+    "label": "Incident type",
+    "key": "incidentType",
+    "kind": "radio",
+    "group": "incidentType",
+    "opt": "Motor vehicle collision"
+  },
+  {
+    "page": 6,
+    "rect": [
+      290.15,
+      323.13,
+      442.08,
+      347.27
+    ],
+    "label": "Other incident type",
+    "key": "otherType",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      21.42,
+      349.03,
+      590.95,
+      374.63
+    ],
+    "label": "Other _______________________",
+    "key": "p6_92",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      188.62,
+      377.25,
+      591.48,
+      404.94
+    ],
+    "label": "Responding supervisor",
+    "key": "supervisor",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      20.38,
+      421.84,
+      591.44,
+      660.31
+    ],
+    "label": "Description of incident",
+    "key": "description",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      462.82,
+      686.57,
+      591.99,
+      708.89
+    ],
+    "label": "Reported date / time",
+    "key": "reported",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      326.74,
+      248.1,
+      396.73,
+      268.63
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      397.69,
+      253.93,
+      450.4,
+      269.5
+    ],
+    "label": "Incident time",
+    "key": "time",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      450.98,
+      254.25,
+      520.29,
+      268.8
+    ],
+    "label": "Bus / vehicle number",
+    "key": "bus",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      520.51,
+      254.4,
+      588.29,
+      269.24
+    ],
+    "label": "Bus model",
+    "key": "busModel",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.56,
+      262.05,
+      34.1,
+      273.66
+    ],
+    "label": "1.1 OVERTURN",
+    "key": "p8_100",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      95.38,
+      262.15,
+      106.87,
+      273.81
+    ],
+    "label": "2.3 PEDESTRIAN",
+    "key": "p8_101",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      318.48,
+      271.43,
+      482.98,
+      291.49
+    ],
+    "label": "Nearest city or town",
+    "key": "city",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.58,
+      276.73,
+      34.09,
+      288.27
+    ],
+    "label": "1.2 BUS OFF",
+    "key": "p8_103",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      484.36,
+      276.87,
+      586.47,
+      291.93
+    ],
+    "label": "State or province",
+    "key": "state",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      95.38,
+      276.95,
+      106.87,
+      288.61
+    ],
+    "label": "2.4 BICYCLIST",
+    "key": "p8_105",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      95.38,
+      291.31,
+      106.87,
+      302.98
+    ],
+    "label": "2.5. ANIMAL",
+    "key": "p8_106",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      322.72,
+      293.26,
+      586.91,
+      315.74
+    ],
+    "label": "Street or highway",
+    "key": "street",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.63,
+      300.2,
+      34.04,
+      311.66
+    ],
+    "label": "1.3 SIDESWIPE",
+    "key": "p8_108",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      95.38,
+      306.22,
+      106.87,
+      317.89
+    ],
+    "label": "2.6 PARKED",
+    "key": "p8_109",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.58,
+      314.76,
+      34.09,
+      326.34
+    ],
+    "label": "1.4FIXED",
+    "key": "p8_110",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      222.24,
+      326.83,
+      237.85,
+      342.02
+    ],
+    "label": "Place",
+    "key": "radio8_GR5",
+    "kind": "radio",
+    "group": "radio8_GR5",
+    "opt": "At"
+  },
+  {
+    "page": 8,
+    "rect": [
+      95.38,
+      329.68,
+      106.87,
+      341.34
+    ],
+    "label": "2.7 TD YARD OR",
+    "key": "p8_112",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      263.77,
+      330.76,
+      585.16,
+      356.22
+    ],
+    "label": "(STREET, HIGHWAY OR OTHER LANDMARK)",
+    "key": "p8_113",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.59,
+      337.77,
+      34.08,
+      349.43
+    ],
+    "label": "1.5",
+    "key": "p8_114",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      222.02,
+      351.64,
+      237.63,
+      366.83
+    ],
+    "label": "Place",
+    "key": "radio8_GR5",
+    "kind": "radio",
+    "group": "radio8_GR5",
+    "opt": "Near"
+  },
+  {
+    "page": 8,
+    "rect": [
+      95.38,
+      352.91,
+      106.87,
+      364.58
+    ],
+    "label": "2.8 WHEELCHAIR",
+    "key": "p8_116",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      264.0,
+      356.95,
+      585.16,
+      384.62
+    ],
+    "label": "AT",
+    "key": "p8_117",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.59,
+      369.79,
+      34.08,
+      381.45
+    ],
+    "label": "1.6 REAR END",
+    "key": "p8_118",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      95.38,
+      375.57,
+      106.87,
+      387.23
+    ],
+    "label": "2.9",
+    "key": "p8_119",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.59,
+      384.48,
+      34.08,
+      396.14
+    ],
+    "label": "1.7 FRONT",
+    "key": "p8_120",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      263.56,
+      385.74,
+      586.03,
+      409.5
+    ],
+    "label": "NEAR",
+    "key": "p8_121",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.59,
+      407.93,
+      34.08,
+      419.6
+    ],
+    "label": "1.8",
+    "key": "p8_122",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      263.13,
+      410.18,
+      586.03,
+      433.72
+    ],
+    "label": "Text146 (row 410, column 263)",
+    "key": "p8_123",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      428.51,
+      442.47,
+      586.03,
+      456.87
+    ],
+    "label": "ENROUTE TO",
+    "key": "p8_124",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      222.11,
+      443.78,
+      316.36,
+      456.0
+    ],
+    "label": "Route number",
+    "key": "route",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      318.55,
+      443.78,
+      425.02,
+      455.13
+    ],
+    "label": "NO. ENROUTE FROM",
+    "key": "p8_126",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      221.67,
+      465.6,
+      345.57,
+      489.81
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      440.11,
+      465.6,
+      474.3,
+      490.44
+    ],
+    "label": "Age",
+    "key": "age",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      475.21,
+      465.6,
+      586.22,
+      490.21
+    ],
+    "label": "Employee ID",
+    "key": "employeeId",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      346.04,
+      465.81,
+      391.35,
+      489.63
+    ],
+    "label": "Date of hire",
+    "key": "hire",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      391.83,
+      466.1,
+      439.52,
+      490.44
+    ],
+    "label": "Date of birth",
+    "key": "dob",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      469.88,
+      34.25,
+      481.54
+    ],
+    "label": "3.1 STRAIGHT AHEAD – PASSING",
+    "key": "p8_132",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      485.73,
+      34.25,
+      497.4
+    ],
+    "label": "3.2 PASSED STRAIGHT AHEAD – BEING",
+    "key": "p8_133",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      392.92,
+      491.1,
+      406.4,
+      503.29
+    ],
+    "label": "Employment status",
+    "key": "radio8_GR6",
+    "kind": "radio",
+    "group": "radio8_GR6",
+    "opt": "Full time"
+  },
+  {
+    "page": 8,
+    "rect": [
+      222.13,
+      503.13,
+      391.82,
+      519.47
+    ],
+    "label": "Location / division name",
+    "key": "division",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      393.35,
+      505.0,
+      406.83,
+      517.19
+    ],
+    "label": "Employment status",
+    "key": "radio8_GR6",
+    "kind": "radio",
+    "group": "radio8_GR6",
+    "opt": "Full time"
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      507.99,
+      34.25,
+      519.65
+    ],
+    "label": "3.3 PASSING STRAIGHT OR AHEAD PASSED – NOT",
+    "key": "p8_137",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      528.64,
+      34.25,
+      540.3
+    ],
+    "label": "3.4 MERGING / LANE CHANGE",
+    "key": "p8_138",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      222.76,
+      532.95,
+      519.54,
+      700.67
+    ],
+    "label": "DESCRIBE DAMAGE",
+    "key": "p8_139",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      521.2,
+      541.57,
+      586.25,
+      700.41
+    ],
+    "label": "TOWED?",
+    "key": "p8_140",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      543.26,
+      34.25,
+      554.92
+    ],
+    "label": "3.5 TURNING LEFT",
+    "key": "p8_141",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      557.77,
+      34.25,
+      569.43
+    ],
+    "label": "3.6 TURNING RIGHT",
+    "key": "p8_142",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      572.39,
+      34.25,
+      584.05
+    ],
+    "label": "3.7 BACKING",
+    "key": "p8_143",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      587.73,
+      34.25,
+      599.4
+    ],
+    "label": "3.8 STOPPED IN TRAFFIC",
+    "key": "p8_144",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      602.49,
+      34.25,
+      614.16
+    ],
+    "label": "3.9 STOPPED AT RR CROSSING",
+    "key": "p8_145",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      617.62,
+      34.25,
+      629.29
+    ],
+    "label": "3.10 WEAVING",
+    "key": "p8_146",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      631.51,
+      34.25,
+      643.18
+    ],
+    "label": "3.11 SKIDDING",
+    "key": "p8_147",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      645.91,
+      34.25,
+      657.58
+    ],
+    "label": "3.12 WRONG SIDE",
+    "key": "p8_148",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      660.6,
+      34.25,
+      672.27
+    ],
+    "label": "3.13 TD VEHICLE PARKED",
+    "key": "p8_149",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 8,
+    "rect": [
+      22.76,
+      675.29,
+      34.25,
+      686.96
+    ],
+    "label": "3.14 ___________________",
+    "key": "p8_150",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      525.11,
+      79.14,
+      538.58,
+      89.62
+    ],
+    "label": "Vehicle 2 driver gender",
+    "key": "radio9_GR7",
+    "kind": "radio",
+    "group": "radio9_GR7",
+    "opt": "Male"
+  },
+  {
+    "page": 9,
+    "rect": [
+      273.93,
+      80.49,
+      397.09,
+      102.52
+    ],
+    "label": "Investigation & Supervisor",
+    "key": "p9_152",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      525.07,
+      89.79,
+      538.54,
+      101.98
+    ],
+    "label": "Vehicle 2 driver gender",
+    "key": "radio9_GR7",
+    "kind": "radio",
+    "group": "radio9_GR7",
+    "opt": "Male"
+  },
+  {
+    "page": 9,
+    "rect": [
+      397.55,
+      90.33,
+      450.74,
+      102.73
+    ],
+    "label": "PHONE",
+    "key": "p9_154",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      451.2,
+      90.76,
+      519.71,
+      102.11
+    ],
+    "label": "PHONE AGE (EST.)",
+    "key": "p9_155",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      25.09,
+      96.0,
+      36.58,
+      107.67
+    ],
+    "label": "4.1 WALKING/RIDING WITH",
+    "key": "p9_156",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      451.2,
+      117.82,
+      519.67,
+      147.47
+    ],
+    "label": "OPER. LIC. NO",
+    "key": "p9_157",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      25.09,
+      119.57,
+      36.58,
+      131.23
+    ],
+    "label": "4.2 WALKING/RIDING AGAINST",
+    "key": "p9_158",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      521.05,
+      123.49,
+      587.34,
+      147.93
+    ],
+    "label": "PROV.",
+    "key": "p9_159",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      214.69,
+      125.24,
+      397.26,
+      147.27
+    ],
+    "label": "CODE)",
+    "key": "p9_160",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      25.09,
+      142.55,
+      36.58,
+      154.21
+    ],
+    "label": "4.3 COMING FROM BEHIND",
+    "key": "p9_161",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      25.09,
+      165.82,
+      36.58,
+      177.49
+    ],
+    "label": "4.4 CROSSING AT INTERSECTION",
+    "key": "p9_162",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      398.41,
+      171.73,
+      448.83,
+      249.84
+    ],
+    "label": "CITY, PHONE",
+    "key": "p9_163",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      451.96,
+      172.16,
+      519.89,
+      214.22
+    ],
+    "label": "& MODEL",
+    "key": "p9_164",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      213.7,
+      174.78,
+      396.32,
+      250.54
+    ],
+    "label": "ZIP CODE)",
+    "key": "p9_165",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      521.98,
+      175.3,
+      585.46,
+      250.73
+    ],
+    "label": "PROV.",
+    "key": "p9_166",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      25.09,
+      180.95,
+      36.58,
+      192.61
+    ],
+    "label": "4.5 CROSSING NOT AT",
+    "key": "p9_167",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      25.09,
+      203.79,
+      36.58,
+      215.45
+    ],
+    "label": "4.6 ALIGHTING FROM A VEHICLE",
+    "key": "p9_168",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      25.09,
+      219.06,
+      36.58,
+      230.72
+    ],
+    "label": "4. 7 ____________________",
+    "key": "p9_169",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      452.75,
+      223.11,
+      518.32,
+      249.49
+    ],
+    "label": "VEH. LIC. NO.",
+    "key": "p9_170",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      327.98,
+      261.74,
+      341.25,
+      276.36
+    ],
+    "label": "Vehicle 2 towed",
+    "key": "radio9_GR8",
+    "kind": "radio",
+    "group": "radio9_GR8",
+    "opt": "No"
+  },
+  {
+    "page": 9,
+    "rect": [
+      300.2,
+      262.09,
+      313.47,
+      276.71
+    ],
+    "label": "Vehicle 2 towed",
+    "key": "radio9_GR8",
+    "kind": "radio",
+    "group": "radio9_GR8",
+    "opt": "Yes"
+  },
+  {
+    "page": 9,
+    "rect": [
+      22.04,
+      268.66,
+      33.53,
+      280.32
+    ],
+    "label": "5.1 BOARDING VEHICLE",
+    "key": "p9_173",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      213.31,
+      277.8,
+      584.55,
+      356.96
+    ],
+    "label": "WAS VEHICLE TOWED? YES NO",
+    "key": "p9_174",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      22.04,
+      283.49,
+      33.53,
+      295.16
+    ],
+    "label": "5.2 ALIGHTING FROM VEHICLE",
+    "key": "p9_175",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      22.04,
+      298.04,
+      33.53,
+      309.7
+    ],
+    "label": "5.3 CAUGHT IN DOORS",
+    "key": "p9_176",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      22.04,
+      312.88,
+      33.53,
+      324.54
+    ],
+    "label": "5.4 SEATED",
+    "key": "p9_177",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      22.04,
+      327.42,
+      33.53,
+      339.09
+    ],
+    "label": "5.5 IN MOTION IN VEHICLE",
+    "key": "p9_178",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      22.04,
+      341.97,
+      33.53,
+      353.63
+    ],
+    "label": "5.6 __________________",
+    "key": "p9_179",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      214.49,
+      369.67,
+      453.79,
+      387.79
+    ],
+    "label": "INSURANCE POLICY",
+    "key": "p9_180",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      457.19,
+      370.71,
+      585.98,
+      387.46
+    ],
+    "label": "POLICY NUMBER",
+    "key": "p9_181",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      285.55,
+      399.19,
+      586.25,
+      415.51
+    ],
+    "label": "PROPERTY DESCRIBE DAMAGE",
+    "key": "p9_182",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      214.23,
+      399.98,
+      283.46,
+      414.34
+    ],
+    "label": "OTHER PROPERTY",
+    "key": "p9_183",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      523.98,
+      416.47,
+      537.25,
+      428.33
+    ],
+    "label": "Vehicle 3 driver gender",
+    "key": "radio9_GR9",
+    "kind": "radio",
+    "group": "radio9_GR9",
+    "opt": "Male"
+  },
+  {
+    "page": 9,
+    "rect": [
+      20.38,
+      416.7,
+      166.42,
+      668.02
+    ],
+    "label": "Text152 (row 417, column 20)",
+    "key": "p9_185",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      274.11,
+      417.02,
+      396.32,
+      439.42
+    ],
+    "label": "PROPERTY DESCRIBE DAMAGE",
+    "key": "p9_186",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      397.81,
+      427.93,
+      450.47,
+      439.5
+    ],
+    "label": "PHONE",
+    "key": "p9_187",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      523.98,
+      428.62,
+      537.25,
+      439.31
+    ],
+    "label": "Vehicle 3 driver gender",
+    "key": "radio9_GR9",
+    "kind": "radio",
+    "group": "radio9_GR9",
+    "opt": "Male"
+  },
+  {
+    "page": 9,
+    "rect": [
+      459.23,
+      428.71,
+      519.37,
+      438.38
+    ],
+    "label": "AGE (EST.)",
+    "key": "p9_189",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      451.8,
+      455.62,
+      519.1,
+      485.67
+    ],
+    "label": "OPER. LIC. NO",
+    "key": "p9_190",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      213.7,
+      463.98,
+      396.32,
+      484.1
+    ],
+    "label": "CODE)",
+    "key": "p9_191",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      521.72,
+      464.24,
+      585.46,
+      484.62
+    ],
+    "label": "PROV.",
+    "key": "p9_192",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      399.45,
+      493.85,
+      450.14,
+      562.82
+    ],
+    "label": "PHONE",
+    "key": "p9_193",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      453.01,
+      510.48,
+      518.84,
+      526.42
+    ],
+    "label": "& MODEL",
+    "key": "p9_194",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      521.46,
+      511.53,
+      585.72,
+      563.26
+    ],
+    "label": "PROV.",
+    "key": "p9_195",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      214.75,
+      512.66,
+      396.06,
+      563.6
+    ],
+    "label": "ZIP CODE)",
+    "key": "p9_196",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      453.01,
+      534.78,
+      519.1,
+      563.78
+    ],
+    "label": "VEH. LIC. NO.",
+    "key": "p9_197",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      299.99,
+      578.44,
+      313.25,
+      593.13
+    ],
+    "label": "Vehicle 3 towed",
+    "key": "radio9_GR11",
+    "kind": "radio",
+    "group": "radio9_GR11",
+    "opt": "Yes"
+  },
+  {
+    "page": 9,
+    "rect": [
+      327.98,
+      578.89,
+      341.25,
+      593.25
+    ],
+    "label": "Vehicle 3 towed",
+    "key": "radio9_GR11",
+    "kind": "radio",
+    "group": "radio9_GR11",
+    "opt": "No"
+  },
+  {
+    "page": 9,
+    "rect": [
+      214.11,
+      623.14,
+      410.31,
+      639.96
+    ],
+    "label": "INSURANCE POLICY",
+    "key": "p9_200",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      411.99,
+      624.13,
+      586.51,
+      640.47
+    ],
+    "label": "POLICY NUMBER",
+    "key": "p9_201",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 9,
+    "rect": [
+      272.15,
+      650.7,
+      585.98,
+      668.56
+    ],
+    "label": "DESCRIBE DAMAGE",
+    "key": "p9_202",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      344.59,
+      109.2,
+      369.41,
+      142.38
+    ],
+    "label": "VEHICLE 2",
+    "key": "p10_203",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      371.24,
+      109.46,
+      391.09,
+      141.86
+    ],
+    "label": "2 3",
+    "key": "p10_204",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      555.94,
+      109.46,
+      586.51,
+      183.66
+    ],
+    "label": "VEH. 2 VEH. 3",
+    "key": "p10_205",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      299.39,
+      109.72,
+      341.72,
+      141.34
+    ],
+    "label": "VEHICLE",
+    "key": "p10_206",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      521.46,
+      110.25,
+      554.11,
+      183.4
+    ],
+    "label": "VEHICLE",
+    "key": "p10_207",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      471.04,
+      110.51,
+      519.37,
+      183.4
+    ],
+    "label": "VEHICLE",
+    "key": "p10_208",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      344.59,
+      143.95,
+      369.15,
+      191.76
+    ],
+    "label": "PERSONS COMPLAINI",
+    "key": "p10_209",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      299.65,
+      144.21,
+      341.98,
+      191.5
+    ],
+    "label": "PERSONS PERSONS COMPLAINI",
+    "key": "p10_210",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      371.24,
+      144.73,
+      390.83,
+      191.23
+    ],
+    "label": "Text169 (row 145, column 371)",
+    "key": "p10_211",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      555.68,
+      192.8,
+      586.25,
+      228.07
+    ],
+    "label": "MPH MPH",
+    "key": "p10_212",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      470.51,
+      193.59,
+      519.63,
+      227.81
+    ],
+    "label": "MPH",
+    "key": "p10_213",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      371.5,
+      193.85,
+      391.35,
+      235.12
+    ],
+    "label": "TRANSPORTED",
+    "key": "p10_214",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      521.2,
+      194.11,
+      553.59,
+      228.07
+    ],
+    "label": "MPH",
+    "key": "p10_215",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      299.65,
+      194.37,
+      341.45,
+      234.34
+    ],
+    "label": "PERSONS TRANSPORTED",
+    "key": "p10_216",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      344.59,
+      194.37,
+      369.41,
+      235.39
+    ],
+    "label": "PERSONS TRANSPORTED",
+    "key": "p10_217",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      521.2,
+      236.43,
+      554.64,
+      262.82
+    ],
+    "label": "MPH",
+    "key": "p10_218",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      556.46,
+      236.95,
+      586.25,
+      262.3
+    ],
+    "label": "MPH MPH",
+    "key": "p10_219",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      299.92,
+      237.22,
+      342.24,
+      270.13
+    ],
+    "label": "PERSONS ADMITTED TO",
+    "key": "p10_220",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      344.07,
+      237.22,
+      369.67,
+      270.66
+    ],
+    "label": "PERSONS ADMITTED TO",
+    "key": "p10_221",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      371.24,
+      237.48,
+      391.09,
+      270.13
+    ],
+    "label": "TO",
+    "key": "p10_222",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      470.77,
+      237.48,
+      518.32,
+      262.3
+    ],
+    "label": "MPH",
+    "key": "p10_223",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      470.25,
+      284.07,
+      586.25,
+      309.93
+    ],
+    "label": "REPORT NO.",
+    "key": "p10_224",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      257.33,
+      284.5,
+      371.47,
+      309.32
+    ],
+    "label": "IF SO, NAME OF OFFICER WITH",
+    "key": "p10_225",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      470.25,
+      284.5,
+      586.25,
+      310.37
+    ],
+    "label": "REPORT NO.",
+    "key": "p10_226",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      373.14,
+      284.85,
+      469.01,
+      311.05
+    ],
+    "label": "WITH BADGE #",
+    "key": "p10_227",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      162.72,
+      312.17,
+      185.39,
+      331.15
+    ],
+    "label": "Police investigate",
+    "key": "radio10_GR12",
+    "kind": "radio",
+    "group": "radio10_GR12",
+    "opt": "Yes"
+  },
+  {
+    "page": 10,
+    "rect": [
+      213.99,
+      312.51,
+      236.66,
+      331.48
+    ],
+    "label": "Police investigate",
+    "key": "radio10_GR12",
+    "kind": "radio",
+    "group": "radio10_GR12",
+    "opt": "No"
+  },
+  {
+    "page": 10,
+    "rect": [
+      257.85,
+      323.95,
+      585.72,
+      348.89
+    ],
+    "label": "NO",
+    "key": "p10_230",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      257.85,
+      324.82,
+      585.72,
+      349.12
+    ],
+    "label": "NO",
+    "key": "p10_231",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      257.85,
+      325.26,
+      585.72,
+      349.55
+    ],
+    "label": "NO",
+    "key": "p10_232",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      256.81,
+      362.61,
+      585.72,
+      405.46
+    ],
+    "label": "IF SO, CHARGE",
+    "key": "p10_233",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      256.81,
+      363.05,
+      585.72,
+      405.89
+    ],
+    "label": "IF SO, CHARGE",
+    "key": "p10_234",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      160.75,
+      363.49,
+      176.66,
+      378.1
+    ],
+    "label": "Citations issued: TD",
+    "key": "radio10_GR13_0",
+    "kind": "check",
+    "group": "radio10_GR13",
+    "opt": "161_363"
+  },
+  {
+    "page": 10,
+    "rect": [
+      256.81,
+      363.92,
+      585.72,
+      406.77
+    ],
+    "label": "ISSUED?",
+    "key": "p10_236",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      160.81,
+      378.71,
+      176.39,
+      392.23
+    ],
+    "label": "Citations issued: Other driver",
+    "key": "radio10_GR13_1",
+    "kind": "check",
+    "group": "radio10_GR13",
+    "opt": "161_379"
+  },
+  {
+    "page": 10,
+    "rect": [
+      160.96,
+      393.37,
+      176.64,
+      406.89
+    ],
+    "label": "Citations issued: None",
+    "key": "radio10_GR13_2",
+    "kind": "check",
+    "group": "radio10_GR13",
+    "opt": "161_393"
+  },
+  {
+    "page": 10,
+    "rect": [
+      244.27,
+      409.03,
+      585.72,
+      426.01
+    ],
+    "label": "DRIVER",
+    "key": "p10_239",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      244.27,
+      409.9,
+      585.72,
+      426.88
+    ],
+    "label": "DRIVER",
+    "key": "p10_240",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      448.05,
+      440.73,
+      585.98,
+      470.32
+    ],
+    "label": "CITY/STATE",
+    "key": "p10_241",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      307.3,
+      440.99,
+      445.69,
+      470.49
+    ],
+    "label": "HOSPITAL",
+    "key": "p10_242",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 10,
+    "rect": [
+      159.39,
+      453.55,
+      173.55,
+      466.09
+    ],
+    "label": "Anyone transported to hospital",
+    "key": "radio10_GR14",
+    "kind": "radio",
+    "group": "radio10_GR14",
+    "opt": "Yes"
+  },
+  {
+    "page": 10,
+    "rect": [
+      194.26,
+      453.84,
+      209.95,
+      467.36
+    ],
+    "label": "Anyone transported to hospital",
+    "key": "radio10_GR14",
+    "kind": "radio",
+    "group": "radio10_GR14",
+    "opt": "No"
+  },
+  {
+    "page": 15,
+    "rect": [
+      21.83,
+      66.49,
+      592.95,
+      267.68
+    ],
+    "label": "Supervisor description of incident",
+    "key": "supervisorDescription",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      476.26,
+      285.02,
+      573.97,
+      312.72
+    ],
+    "label": "Date of report",
+    "key": "reportDate",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      25.31,
+      294.98,
+      339.05,
+      332.95
+    ],
+    "label": "Supervisor signature",
+    "key": "supervisorSignature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.15,
+      393.63,
+      145.15,
+      415.18
+    ],
+    "label": "Witness 1 · Name",
+    "key": "p15_248",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      146.18,
+      393.82,
+      177.82,
+      415.2
+    ],
+    "label": "Witness 1 · Age",
+    "key": "p15_249",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      178.47,
+      395.13,
+      245.02,
+      414.98
+    ],
+    "label": "Witness 1 · Home phone",
+    "key": "p15_250",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      331.2,
+      395.13,
+      596.95,
+      414.98
+    ],
+    "label": "Witness 1 · Address",
+    "key": "p15_251",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      245.24,
+      395.35,
+      330.55,
+      414.98
+    ],
+    "label": "Witness 1 · Business phone",
+    "key": "p15_252",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.15,
+      415.71,
+      145.15,
+      437.26
+    ],
+    "label": "Witness 2 · Name",
+    "key": "p15_253",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      146.4,
+      416.29,
+      177.82,
+      436.8
+    ],
+    "label": "Witness 2 · Age",
+    "key": "p15_254",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      178.69,
+      416.51,
+      245.46,
+      436.36
+    ],
+    "label": "Witness 2 · Home phone",
+    "key": "p15_255",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      246.33,
+      416.73,
+      330.33,
+      436.58
+    ],
+    "label": "Witness 2 · Business phone",
+    "key": "p15_256",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      331.42,
+      417.16,
+      596.73,
+      436.8
+    ],
+    "label": "Witness 2 · Address",
+    "key": "p15_257",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.15,
+      437.49,
+      145.15,
+      459.04
+    ],
+    "label": "Witness 3 · Name",
+    "key": "p15_258",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      246.76,
+      438.33,
+      330.98,
+      458.62
+    ],
+    "label": "Witness 3 · Business phone",
+    "key": "p15_259",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      147.05,
+      438.55,
+      177.6,
+      457.96
+    ],
+    "label": "Witness 3 · Age",
+    "key": "p15_260",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      179.13,
+      438.55,
+      245.46,
+      458.18
+    ],
+    "label": "Witness 3 · Home phone",
+    "key": "p15_261",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      332.73,
+      438.76,
+      596.73,
+      458.4
+    ],
+    "label": "Witness 3 · Address",
+    "key": "p15_262",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.72,
+      458.42,
+      145.72,
+      479.97
+    ],
+    "label": "Witness 4 · Name",
+    "key": "p15_263",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      146.62,
+      459.71,
+      177.6,
+      479.56
+    ],
+    "label": "Witness 4 · Age",
+    "key": "p15_264",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      178.69,
+      459.93,
+      245.46,
+      480.0
+    ],
+    "label": "Witness 4 · Home phone",
+    "key": "p15_265",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      246.55,
+      460.15,
+      331.42,
+      480.65
+    ],
+    "label": "Witness 4 · Business phone",
+    "key": "p15_266",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      332.29,
+      460.58,
+      596.95,
+      480.22
+    ],
+    "label": "Witness 4 · Address",
+    "key": "p15_267",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.72,
+      480.5,
+      145.72,
+      502.05
+    ],
+    "label": "Witness 5 · Name",
+    "key": "p15_268",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      146.18,
+      481.75,
+      177.82,
+      501.6
+    ],
+    "label": "Witness 5 · Age",
+    "key": "p15_269",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      179.35,
+      481.75,
+      244.15,
+      500.29
+    ],
+    "label": "Witness 5 · Home phone",
+    "key": "p15_270",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      246.98,
+      481.75,
+      330.55,
+      501.6
+    ],
+    "label": "Witness 5 · Business phone",
+    "key": "p15_271",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      332.07,
+      481.75,
+      597.16,
+      501.82
+    ],
+    "label": "Witness 5 · Address",
+    "key": "p15_272",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.72,
+      502.28,
+      145.72,
+      523.83
+    ],
+    "label": "Witness 6 · Name",
+    "key": "p15_273",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      146.84,
+      502.91,
+      177.6,
+      523.85
+    ],
+    "label": "Witness 6 · Age",
+    "key": "p15_274",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      247.42,
+      503.13,
+      330.76,
+      522.98
+    ],
+    "label": "Witness 6 · Business phone",
+    "key": "p15_275",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      179.13,
+      503.56,
+      245.89,
+      523.2
+    ],
+    "label": "Witness 6 · Home phone",
+    "key": "p15_276",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      333.16,
+      503.56,
+      596.95,
+      523.42
+    ],
+    "label": "Witness 6 · Address",
+    "key": "p15_277",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.2,
+      523.97,
+      145.2,
+      545.52
+    ],
+    "label": "Witness 7 · Name",
+    "key": "p15_278",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      333.16,
+      524.73,
+      596.51,
+      544.58
+    ],
+    "label": "Witness 7 · Address",
+    "key": "p15_279",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      146.84,
+      524.95,
+      177.38,
+      544.15
+    ],
+    "label": "Witness 7 · Age",
+    "key": "p15_280",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      246.76,
+      525.38,
+      331.2,
+      544.8
+    ],
+    "label": "Witness 7 · Business phone",
+    "key": "p15_281",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      178.91,
+      525.6,
+      245.02,
+      544.15
+    ],
+    "label": "Witness 7 · Home phone",
+    "key": "p15_282",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      178.91,
+      545.46,
+      245.46,
+      566.18
+    ],
+    "label": "Witness 8 · Home phone",
+    "key": "p15_283",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      246.98,
+      545.46,
+      330.55,
+      566.84
+    ],
+    "label": "Witness 8 · Business phone",
+    "key": "p15_284",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      332.51,
+      545.89,
+      596.51,
+      565.96
+    ],
+    "label": "Witness 8 · Address",
+    "key": "p15_285",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      19.2,
+      546.04,
+      145.2,
+      567.59
+    ],
+    "label": "Witness 8 · Name",
+    "key": "p15_286",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 15,
+    "rect": [
+      145.75,
+      546.33,
+      178.04,
+      567.05
+    ],
+    "label": "Witness 8 · Age",
+    "key": "p15_287",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.2,
+      102.98,
+      596.36,
+      125.09
+    ],
+    "label": "PHONE ADDRESS (STREET & NO., CITY & STATE OR PROV.)",
+    "key": "p16_288",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      178.04,
+      103.34,
+      245.31,
+      124.73
+    ],
+    "label": "Witness 9 · Home phone",
+    "key": "p16_289",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.74,
+      103.42,
+      330.84,
+      124.95
+    ],
+    "label": "Witness 9 · Business phone",
+    "key": "p16_290",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.62,
+      103.64,
+      178.04,
+      124.95
+    ],
+    "label": "Witness 9 · Age",
+    "key": "p16_291",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      103.74,
+      146.18,
+      124.47
+    ],
+    "label": "Witness 9 · Name",
+    "key": "p16_292",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.96,
+      124.87,
+      245.6,
+      146.47
+    ],
+    "label": "Witness 10 · Home phone",
+    "key": "p16_293",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.82,
+      124.95,
+      331.05,
+      146.4
+    ],
+    "label": "Witness 10 · Business phone",
+    "key": "p16_294",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.54,
+      125.09,
+      177.82,
+      146.76
+    ],
+    "label": "Witness 10 · Age",
+    "key": "p16_295",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.64,
+      125.13,
+      146.18,
+      146.07
+    ],
+    "label": "Witness 10 · Name",
+    "key": "p16_296",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.2,
+      125.13,
+      596.4,
+      146.4
+    ],
+    "label": "Witness 10 · Address",
+    "key": "p16_297",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.64,
+      146.62,
+      146.07,
+      167.56
+    ],
+    "label": "Witness 11 · Name",
+    "key": "p16_298",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.09,
+      146.62,
+      596.62,
+      167.67
+    ],
+    "label": "Witness 11 · Address",
+    "key": "p16_299",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.6,
+      146.76,
+      331.05,
+      168.07
+    ],
+    "label": "Witness 11 · Business phone",
+    "key": "p16_300",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.96,
+      146.84,
+      245.67,
+      167.78
+    ],
+    "label": "Witness 11 · Home phone",
+    "key": "p16_301",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.62,
+      146.91,
+      177.82,
+      168.07
+    ],
+    "label": "Witness 11 · Age",
+    "key": "p16_302",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.53,
+      168.0,
+      146.18,
+      189.49
+    ],
+    "label": "Witness 12 · Name",
+    "key": "p16_303",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.53,
+      168.0,
+      330.84,
+      189.38
+    ],
+    "label": "Witness 12 · Business phone",
+    "key": "p16_304",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.09,
+      168.11,
+      596.51,
+      189.93
+    ],
+    "label": "Witness 12 · Address",
+    "key": "p16_305",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.69,
+      168.22,
+      177.6,
+      189.31
+    ],
+    "label": "Witness 12 · Age",
+    "key": "p16_306",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.74,
+      168.22,
+      245.38,
+      189.6
+    ],
+    "label": "Witness 12 · Home phone",
+    "key": "p16_307",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.4,
+      189.53,
+      177.38,
+      211.27
+    ],
+    "label": "Witness 13 · Age",
+    "key": "p16_308",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      189.6,
+      145.96,
+      210.76
+    ],
+    "label": "Witness 13 · Name",
+    "key": "p16_309",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.67,
+      189.74,
+      331.05,
+      211.13
+    ],
+    "label": "Witness 13 · Business phone",
+    "key": "p16_310",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.74,
+      189.82,
+      245.6,
+      210.84
+    ],
+    "label": "Witness 13 · Home phone",
+    "key": "p16_311",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.98,
+      189.93,
+      596.4,
+      210.87
+    ],
+    "label": "Witness 13 · Address",
+    "key": "p16_312",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.31,
+      210.98,
+      596.4,
+      233.13
+    ],
+    "label": "Witness 14 · Address",
+    "key": "p16_313",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.62,
+      211.13,
+      177.6,
+      232.8
+    ],
+    "label": "Witness 14 · Age",
+    "key": "p16_314",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.82,
+      211.2,
+      245.53,
+      232.58
+    ],
+    "label": "Witness 14 · Home phone",
+    "key": "p16_315",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      211.31,
+      145.96,
+      232.58
+    ],
+    "label": "Witness 14 · Name",
+    "key": "p16_316",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.6,
+      211.34,
+      331.05,
+      232.58
+    ],
+    "label": "Witness 14 · Business phone",
+    "key": "p16_317",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.98,
+      232.58,
+      596.29,
+      254.07
+    ],
+    "label": "Witness 15 · Address",
+    "key": "p16_318",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      232.91,
+      146.18,
+      254.29
+    ],
+    "label": "Witness 15 · Name",
+    "key": "p16_319",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.96,
+      232.95,
+      245.6,
+      254.26
+    ],
+    "label": "Witness 15 · Home phone",
+    "key": "p16_320",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.74,
+      233.09,
+      330.84,
+      254.47
+    ],
+    "label": "Witness 15 · Business phone",
+    "key": "p16_321",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.54,
+      233.16,
+      177.96,
+      254.54
+    ],
+    "label": "Witness 15 · Age",
+    "key": "p16_322",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.6,
+      254.4,
+      330.84,
+      275.78
+    ],
+    "label": "Witness 16 · Business phone",
+    "key": "p16_323",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.96,
+      254.47,
+      245.46,
+      275.93
+    ],
+    "label": "Witness 16 · Home phone",
+    "key": "p16_324",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.2,
+      254.51,
+      596.62,
+      275.56
+    ],
+    "label": "Witness 16 · Address",
+    "key": "p16_325",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.47,
+      254.69,
+      177.96,
+      275.78
+    ],
+    "label": "Witness 16 · Age",
+    "key": "p16_326",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.2,
+      254.73,
+      146.07,
+      276.22
+    ],
+    "label": "Witness 16 · Name",
+    "key": "p16_327",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.98,
+      275.89,
+      596.84,
+      297.38
+    ],
+    "label": "Witness 17 · Address",
+    "key": "p16_328",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.62,
+      276.07,
+      177.82,
+      297.45
+    ],
+    "label": "Witness 17 · Age",
+    "key": "p16_329",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.31,
+      276.11,
+      146.18,
+      297.49
+    ],
+    "label": "Witness 17 · Name",
+    "key": "p16_330",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      178.04,
+      276.15,
+      245.46,
+      297.38
+    ],
+    "label": "Witness 17 · Home phone",
+    "key": "p16_331",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.46,
+      276.15,
+      331.05,
+      297.38
+    ],
+    "label": "Witness 17 · Business phone",
+    "key": "p16_332",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.38,
+      297.53,
+      330.84,
+      318.91
+    ],
+    "label": "Witness 18 · Business phone",
+    "key": "p16_333",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.96,
+      297.6,
+      245.46,
+      318.84
+    ],
+    "label": "Witness 18 · Home phone",
+    "key": "p16_334",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.69,
+      297.67,
+      177.74,
+      318.91
+    ],
+    "label": "Witness 18 · Age",
+    "key": "p16_335",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.76,
+      297.82,
+      596.73,
+      319.09
+    ],
+    "label": "Witness 18 · Address",
+    "key": "p16_336",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.64,
+      298.04,
+      146.4,
+      319.2
+    ],
+    "label": "Witness 18 · Name",
+    "key": "p16_337",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.96,
+      318.98,
+      245.31,
+      340.58
+    ],
+    "label": "Witness 19 · Home phone",
+    "key": "p16_338",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.09,
+      319.09,
+      596.84,
+      340.47
+    ],
+    "label": "Witness 19 · Address",
+    "key": "p16_339",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.67,
+      319.13,
+      330.91,
+      340.51
+    ],
+    "label": "Witness 19 · Business phone",
+    "key": "p16_340",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      319.2,
+      146.07,
+      340.47
+    ],
+    "label": "Witness 19 · Name",
+    "key": "p16_341",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.62,
+      319.27,
+      177.74,
+      340.51
+    ],
+    "label": "Witness 19 · Age",
+    "key": "p16_342",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.42,
+      340.58,
+      145.96,
+      362.18
+    ],
+    "label": "Witness 20 · Name",
+    "key": "p16_343",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.74,
+      340.73,
+      245.46,
+      362.11
+    ],
+    "label": "Witness 20 · Home phone",
+    "key": "p16_344",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.46,
+      340.73,
+      330.76,
+      362.11
+    ],
+    "label": "Witness 20 · Business phone",
+    "key": "p16_345",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.31,
+      340.91,
+      596.62,
+      362.62
+    ],
+    "label": "Witness 20 · Address",
+    "key": "p16_346",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.4,
+      340.95,
+      177.6,
+      362.11
+    ],
+    "label": "Witness 20 · Age",
+    "key": "p16_347",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.67,
+      362.4,
+      245.31,
+      383.78
+    ],
+    "label": "Witness 21 · Home phone",
+    "key": "p16_348",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.69,
+      362.47,
+      177.53,
+      383.64
+    ],
+    "label": "Witness 21 · Age",
+    "key": "p16_349",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      362.51,
+      145.85,
+      383.89
+    ],
+    "label": "Witness 21 · Name",
+    "key": "p16_350",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.31,
+      362.62,
+      330.84,
+      384.0
+    ],
+    "label": "Witness 21 · Business phone",
+    "key": "p16_351",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.87,
+      362.62,
+      596.62,
+      383.89
+    ],
+    "label": "Witness 21 · Address",
+    "key": "p16_352",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.67,
+      384.14,
+      245.31,
+      405.6
+    ],
+    "label": "Witness 22 · Home phone",
+    "key": "p16_353",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.38,
+      384.14,
+      330.76,
+      405.31
+    ],
+    "label": "Witness 22 · Business phone",
+    "key": "p16_354",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      384.22,
+      146.29,
+      405.38
+    ],
+    "label": "Witness 22 · Name",
+    "key": "p16_355",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.47,
+      384.22,
+      177.82,
+      405.38
+    ],
+    "label": "Witness 22 · Age",
+    "key": "p16_356",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.2,
+      384.22,
+      596.18,
+      405.38
+    ],
+    "label": "Witness 22 · Address",
+    "key": "p16_357",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      405.6,
+      146.29,
+      426.98
+    ],
+    "label": "Witness 23 · Name",
+    "key": "p16_358",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.54,
+      405.6,
+      177.67,
+      426.91
+    ],
+    "label": "Witness 23 · Age",
+    "key": "p16_359",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.6,
+      405.6,
+      330.76,
+      426.98
+    ],
+    "label": "Witness 23 · Business phone",
+    "key": "p16_360",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.55,
+      405.6,
+      596.62,
+      427.09
+    ],
+    "label": "Witness 23 · Address",
+    "key": "p16_361",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.96,
+      405.82,
+      245.53,
+      426.91
+    ],
+    "label": "Witness 23 · Home phone",
+    "key": "p16_362",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.67,
+      426.98,
+      331.13,
+      448.65
+    ],
+    "label": "Witness 24 · Business phone",
+    "key": "p16_363",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.42,
+      427.2,
+      146.18,
+      448.36
+    ],
+    "label": "Witness 24 · Name",
+    "key": "p16_364",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.54,
+      427.27,
+      177.6,
+      448.65
+    ],
+    "label": "Witness 24 · Age",
+    "key": "p16_365",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.09,
+      427.31,
+      596.62,
+      448.47
+    ],
+    "label": "Witness 24 · Address",
+    "key": "p16_366",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.89,
+      427.35,
+      245.31,
+      448.58
+    ],
+    "label": "Witness 24 · Home phone",
+    "key": "p16_367",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.89,
+      448.58,
+      245.67,
+      470.26
+    ],
+    "label": "Witness 25 · Home phone",
+    "key": "p16_368",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.53,
+      448.8,
+      146.18,
+      470.07
+    ],
+    "label": "Witness 25 · Name",
+    "key": "p16_369",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.67,
+      448.8,
+      331.05,
+      470.33
+    ],
+    "label": "Witness 25 · Business phone",
+    "key": "p16_370",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.09,
+      448.8,
+      596.51,
+      470.18
+    ],
+    "label": "Witness 25 · Address",
+    "key": "p16_371",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.62,
+      448.95,
+      177.74,
+      470.18
+    ],
+    "label": "Witness 25 · Age",
+    "key": "p16_372",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.64,
+      470.07,
+      146.07,
+      491.78
+    ],
+    "label": "Witness 26 · Name",
+    "key": "p16_373",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.6,
+      470.47,
+      330.76,
+      491.86
+    ],
+    "label": "Witness 26 · Business phone",
+    "key": "p16_374",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      331.2,
+      470.51,
+      596.18,
+      491.67
+    ],
+    "label": "Witness 26 · Address",
+    "key": "p16_375",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.62,
+      470.62,
+      177.89,
+      491.93
+    ],
+    "label": "Witness 26 · Age",
+    "key": "p16_376",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      178.11,
+      470.62,
+      245.53,
+      492.07
+    ],
+    "label": "Witness 26 · Home phone",
+    "key": "p16_377",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.87,
+      491.67,
+      596.29,
+      513.49
+    ],
+    "label": "Witness 27 · Address",
+    "key": "p16_378",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      491.89,
+      146.18,
+      513.71
+    ],
+    "label": "Witness 27 · Name",
+    "key": "p16_379",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.67,
+      491.93,
+      330.91,
+      513.45
+    ],
+    "label": "Witness 27 · Business phone",
+    "key": "p16_380",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.54,
+      492.07,
+      177.67,
+      513.45
+    ],
+    "label": "Witness 27 · Age",
+    "key": "p16_381",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.89,
+      492.14,
+      245.53,
+      513.38
+    ],
+    "label": "Witness 27 · Home phone",
+    "key": "p16_382",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      178.04,
+      513.38,
+      245.46,
+      534.98
+    ],
+    "label": "Witness 28 · Home phone",
+    "key": "p16_383",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.74,
+      513.45,
+      331.2,
+      534.91
+    ],
+    "label": "Witness 28 · Business phone",
+    "key": "p16_384",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.98,
+      513.6,
+      596.84,
+      535.09
+    ],
+    "label": "Witness 29 · Address",
+    "key": "p16_385",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.54,
+      513.82,
+      177.67,
+      535.27
+    ],
+    "label": "Witness 29 · Age",
+    "key": "p16_386",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.75,
+      514.15,
+      146.29,
+      534.87
+    ],
+    "label": "Witness 29 · Name",
+    "key": "p16_387",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      19.2,
+      534.98,
+      146.18,
+      556.58
+    ],
+    "label": "Witness 30 · Name",
+    "key": "p16_388",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      146.69,
+      535.13,
+      177.82,
+      556.58
+    ],
+    "label": "Witness 30 · Age",
+    "key": "p16_389",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      245.46,
+      535.13,
+      331.05,
+      556.66
+    ],
+    "label": "Witness 30 · Business phone",
+    "key": "p16_390",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      177.82,
+      535.27,
+      245.31,
+      556.58
+    ],
+    "label": "Witness 30 · Home phone",
+    "key": "p16_391",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 16,
+    "rect": [
+      330.87,
+      535.42,
+      596.4,
+      556.69
+    ],
+    "label": "Witness 30 · Address",
+    "key": "p16_392",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      439.61,
+      129.04,
+      461.01,
+      148.93
+    ],
+    "label": "MOBILITY DEVICE",
+    "key": "p17_393",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      280.31,
+      129.08,
+      301.7,
+      148.98
+    ],
+    "label": "PASSENGER INJURY",
+    "key": "p17_394",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      60.1,
+      130.05,
+      81.49,
+      149.94
+    ],
+    "label": "MOTOR VEHICLE ACCIDENT",
+    "key": "p17_395",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      471.75,
+      151.1,
+      556.56,
+      178.77
+    ],
+    "label": "MOBILITY DEVICE",
+    "key": "p17_396",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      102.15,
+      155.97,
+      292.08,
+      178.77
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      324.47,
+      155.97,
+      415.13,
+      177.91
+    ],
+    "label": "Job title",
+    "key": "jobTitle",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      467.68,
+      179.39,
+      553.16,
+      200.1
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      293.47,
+      179.71,
+      389.01,
+      200.55
+    ],
+    "label": "Incident time",
+    "key": "time",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      85.17,
+      180.52,
+      213.18,
+      199.33
+    ],
+    "label": "Location / division name",
+    "key": "division",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      118.3,
+      200.57,
+      227.29,
+      218.41
+    ],
+    "label": "Employee cell phone",
+    "key": "employeeCell",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      322.64,
+      202.21,
+      418.52,
+      219.74
+    ],
+    "label": "Employee home phone",
+    "key": "employeeHome",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      445.17,
+      202.99,
+      552.28,
+      219.26
+    ],
+    "label": "Email",
+    "key": "employeeEmail",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      213.96,
+      223.63,
+      549.93,
+      244.01
+    ],
+    "label": "Incident location",
+    "key": "location",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      100.32,
+      248.71,
+      216.32,
+      266.21
+    ],
+    "label": "Bus / vehicle number",
+    "key": "bus",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      291.56,
+      251.32,
+      549.41,
+      273.03
+    ],
+    "label": "Route number",
+    "key": "route",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      124.09,
+      274.84,
+      543.4,
+      290.06
+    ],
+    "label": "Names of passengers",
+    "key": "passengers",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      36.05,
+      292.34,
+      542.36,
+      311.08
+    ],
+    "label": "Names of passengers continued",
+    "key": "passengers2",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      162.77,
+      336.66,
+      180.06,
+      352.94
+    ],
+    "label": "Any party injured",
+    "key": "radio17_GR15",
+    "kind": "radio",
+    "group": "radio17_GR15",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      201.39,
+      337.24,
+      218.68,
+      353.52
+    ],
+    "label": "Any party injured",
+    "key": "radio17_GR15",
+    "kind": "radio",
+    "group": "radio17_GR15",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      126.59,
+      355.56,
+      542.36,
+      376.7
+    ],
+    "label": "involved injured? YES NO",
+    "key": "p17_412",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      238.56,
+      377.24,
+      253.66,
+      392.36
+    ],
+    "label": "Visited scene",
+    "key": "radio17_GR16",
+    "kind": "radio",
+    "group": "radio17_GR16",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      203.14,
+      377.53,
+      218.24,
+      392.65
+    ],
+    "label": "Visited scene",
+    "key": "radio17_GR16",
+    "kind": "radio",
+    "group": "radio17_GR16",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      158.99,
+      396.59,
+      174.97,
+      411.7
+    ],
+    "label": "Checked equipment",
+    "key": "radio17_GR17",
+    "kind": "radio",
+    "group": "radio17_GR17",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      193.32,
+      396.88,
+      208.43,
+      412.0
+    ],
+    "label": "Checked equipment",
+    "key": "radio17_GR17",
+    "kind": "radio",
+    "group": "radio17_GR17",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      193.17,
+      416.51,
+      208.28,
+      431.63
+    ],
+    "label": "Talked to witnesses",
+    "key": "radio17_GR18",
+    "kind": "radio",
+    "group": "radio17_GR18",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      158.26,
+      417.1,
+      173.37,
+      432.21
+    ],
+    "label": "Talked to witnesses",
+    "key": "radio17_GR18",
+    "kind": "radio",
+    "group": "radio17_GR18",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      124.67,
+      444.88,
+      139.77,
+      460.0
+    ],
+    "label": "Video available",
+    "key": "radio17_GR19",
+    "kind": "radio",
+    "group": "radio17_GR19",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      160.74,
+      445.02,
+      175.84,
+      460.14
+    ],
+    "label": "Video available",
+    "key": "radio17_GR19",
+    "kind": "radio",
+    "group": "radio17_GR19",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      293.68,
+      445.75,
+      308.79,
+      460.87
+    ],
+    "label": "Video secured",
+    "key": "radio17_GR20",
+    "kind": "radio",
+    "group": "radio17_GR20",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      329.76,
+      445.75,
+      344.86,
+      460.87
+    ],
+    "label": "Video secured",
+    "key": "radio17_GR20",
+    "kind": "radio",
+    "group": "radio17_GR20",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      208.76,
+      462.15,
+      537.13,
+      482.84
+    ],
+    "label": "Was video secured? YES NO",
+    "key": "p17_423",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      122.05,
+      485.02,
+      137.15,
+      500.14
+    ],
+    "label": "Pictures taken",
+    "key": "radio17_GR21",
+    "kind": "radio",
+    "group": "radio17_GR21",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      158.41,
+      485.02,
+      173.52,
+      500.14
+    ],
+    "label": "Pictures taken",
+    "key": "radio17_GR21",
+    "kind": "radio",
+    "group": "radio17_GR21",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      249.49,
+      485.4,
+      538.96,
+      504.14
+    ],
+    "label": "YES NO If no, why not?",
+    "key": "p17_426",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      157.97,
+      504.08,
+      173.08,
+      519.2
+    ],
+    "label": "Police report available",
+    "key": "radio17_GR22",
+    "kind": "radio",
+    "group": "radio17_GR22",
+    "opt": "Yes"
+  },
+  {
+    "page": 17,
+    "rect": [
+      193.76,
+      504.37,
+      208.86,
+      519.49
+    ],
+    "label": "Police report available",
+    "key": "radio17_GR22",
+    "kind": "radio",
+    "group": "radio17_GR22",
+    "opt": "No"
+  },
+  {
+    "page": 17,
+    "rect": [
+      276.93,
+      522.5,
+      552.81,
+      546.51
+    ],
+    "label": "expect for it to be available?",
+    "key": "p17_429",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 17,
+    "rect": [
+      21.42,
+      566.65,
+      555.42,
+      724.19
+    ],
+    "label": "Describe in detail what happened (attach additional pages if necessary)",
+    "key": "p17_430",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      223.22,
+      77.2,
+      240.45,
+      93.89
+    ],
+    "label": "Bus Washing",
+    "key": "p18_431",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      35.67,
+      77.78,
+      52.91,
+      94.47
+    ],
+    "label": "Bus Cleaning",
+    "key": "p18_432",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      404.8,
+      78.22,
+      422.04,
+      94.91
+    ],
+    "label": "Door-to-Door Service",
+    "key": "p18_433",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      223.22,
+      95.6,
+      240.45,
+      112.29
+    ],
+    "label": "Fueling",
+    "key": "p18_434",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      35.67,
+      95.89,
+      52.91,
+      112.58
+    ],
+    "label": "Driving",
+    "key": "p18_435",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      404.8,
+      96.6,
+      422.04,
+      113.29
+    ],
+    "label": "Maintenance Operations",
+    "key": "p18_436",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      35.67,
+      113.42,
+      52.91,
+      130.11
+    ],
+    "label": "Office Activities",
+    "key": "p18_437",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      223.22,
+      113.76,
+      240.45,
+      130.46
+    ],
+    "label": "Passenger Loading",
+    "key": "p18_438",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      404.8,
+      114.2,
+      422.04,
+      130.89
+    ],
+    "label": "Passenger Off-Loading",
+    "key": "p18_439",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      35.67,
+      131.38,
+      52.91,
+      148.07
+    ],
+    "label": "Pre-Trip/Post-Trip Inspection",
+    "key": "p18_440",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      404.8,
+      132.67,
+      422.04,
+      149.36
+    ],
+    "label": "Wheelchair Securement",
+    "key": "p18_441",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      223.22,
+      132.96,
+      240.45,
+      149.66
+    ],
+    "label": "Wheelchair Lift Operations",
+    "key": "p18_442",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      76.81,
+      152.05,
+      202.21,
+      168.67
+    ],
+    "label": "Pre-Trip/Post-Trip Inspection",
+    "key": "p18_443",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      35.67,
+      153.82,
+      52.91,
+      170.51
+    ],
+    "label": "Other",
+    "key": "p18_444",
+    "kind": "check",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      434.72,
+      189.41,
+      584.72,
+      211.41
+    ],
+    "label": "Date",
+    "key": "p18_445",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      432.89,
+      211.8,
+      580.24,
+      231.54
+    ],
+    "label": "Date",
+    "key": "p18_446",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      91.96,
+      257.59,
+      303.57,
+      273.72
+    ],
+    "label": "Completed by:",
+    "key": "p18_447",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      326.56,
+      258.64,
+      404.42,
+      273.63
+    ],
+    "label": "Date:",
+    "key": "p18_448",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      530.76,
+      258.95,
+      546.47,
+      273.05
+    ],
+    "label": "NO",
+    "key": "radio18_GR23",
+    "kind": "radio",
+    "group": "radio18_GR23",
+    "opt": "NO"
+  },
+  {
+    "page": 18,
+    "rect": [
+      497.16,
+      259.27,
+      512.87,
+      273.38
+    ],
+    "label": "YES",
+    "key": "radio18_GR23",
+    "kind": "radio",
+    "group": "radio18_GR23",
+    "opt": "YES"
+  },
+  {
+    "page": 18,
+    "rect": [
+      88.3,
+      275.36,
+      303.05,
+      295.19
+    ],
+    "label": "Completed by:",
+    "key": "p18_451",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 18,
+    "rect": [
+      530.62,
+      277.56,
+      546.33,
+      291.67
+    ],
+    "label": "NO",
+    "key": "radio18_GR24",
+    "kind": "radio",
+    "group": "radio18_GR24",
+    "opt": "NO"
+  },
+  {
+    "page": 18,
+    "rect": [
+      497.02,
+      278.0,
+      512.73,
+      292.11
+    ],
+    "label": "YES",
+    "key": "radio18_GR24",
+    "kind": "radio",
+    "group": "radio18_GR24",
+    "opt": "YES"
+  },
+  {
+    "page": 18,
+    "rect": [
+      326.04,
+      282.93,
+      405.72,
+      306.59
+    ],
+    "label": "Date: Investigation",
+    "key": "p18_454",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      281.37,
+      245.84,
+      363.66,
+      259.0
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      143.48,
+      307.2,
+      360.61,
+      334.82
+    ],
+    "label": "Passenger signature",
+    "key": "passengerSignature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      417.74,
+      310.37,
+      503.43,
+      333.88
+    ],
+    "label": "Passenger signature date",
+    "key": "passengerSignDate",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      141.34,
+      352.95,
+      362.35,
+      378.29
+    ],
+    "label": "Passenger printed name",
+    "key": "passengerName",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      161.28,
+      415.07,
+      360.26,
+      443.47
+    ],
+    "label": "Operator signature (typed)",
+    "key": "operatorSignature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      416.17,
+      416.17,
+      524.33,
+      442.23
+    ],
+    "label": "Operator signature date",
+    "key": "operatorSignDate",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      167.46,
+      460.85,
+      362.62,
+      485.26
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      315.07,
+      505.26,
+      359.48,
+      527.8
+    ],
+    "label": "Bus / vehicle number",
+    "key": "bus",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      240.09,
+      506.83,
+      287.64,
+      528.25
+    ],
+    "label": "Route number",
+    "key": "route",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      74.98,
+      507.35,
+      143.69,
+      529.51
+    ],
+    "label": "Project number",
+    "key": "project",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      117.64,
+      552.61,
+      361.66,
+      581.15
+    ],
+    "label": "Witness signature",
+    "key": "refusalWitnessSignature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      417.48,
+      557.77,
+      520.15,
+      580.38
+    ],
+    "label": "Witness date",
+    "key": "witnessDate",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 19,
+    "rect": [
+      123.57,
+      597.48,
+      361.31,
+      623.18
+    ],
+    "label": "Witness printed name",
+    "key": "refusalWitness",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      64.96,
+      57.39,
+      141.76,
+      73.59
+    ],
+    "label": "Date",
+    "key": "assessmentDate",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      475.96,
+      57.39,
+      568.96,
+      73.59
+    ],
+    "label": "Location / division name",
+    "key": "division",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      117.04,
+      81.51,
+      347.08,
+      97.71
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      471.52,
+      81.51,
+      570.16,
+      97.71
+    ],
+    "label": "Date of hire",
+    "key": "hire",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      35.61,
+      138.8,
+      575.85,
+      152.92
+    ],
+    "label": "Brief description of collision, injury or event (line 5)",
+    "key": "p22_472",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      35.61,
+      154.67,
+      575.85,
+      168.68
+    ],
+    "label": "Brief description of collision, injury or event (line 6)",
+    "key": "p22_473",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      35.61,
+      170.97,
+      575.85,
+      187.16
+    ],
+    "label": "Brief description of collision, injury or event (line 7)",
+    "key": "p22_474",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      485.24,
+      192.54,
+      507.16,
+      206.29
+    ],
+    "label": "Preventable",
+    "key": "radio22_Group30",
+    "kind": "radio",
+    "group": "radio22_Group30",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.42,
+      192.71,
+      548.34,
+      206.45
+    ],
+    "label": "Preventable",
+    "key": "radio22_Group30",
+    "kind": "radio",
+    "group": "radio22_Group30",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      484.49,
+      227.36,
+      506.42,
+      241.11
+    ],
+    "label": "Prior observations",
+    "key": "radio22_Group31",
+    "kind": "radio",
+    "group": "radio22_Group31",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.13,
+      227.65,
+      548.05,
+      241.4
+    ],
+    "label": "Prior observations",
+    "key": "radio22_Group31",
+    "kind": "radio",
+    "group": "radio22_Group31",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      484.85,
+      244.96,
+      506.78,
+      258.71
+    ],
+    "label": "Training documents",
+    "key": "radio22_Group32",
+    "kind": "radio",
+    "group": "radio22_Group32",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.16,
+      245.36,
+      548.09,
+      259.11
+    ],
+    "label": "Training documents",
+    "key": "radio22_Group32",
+    "kind": "radio",
+    "group": "radio22_Group32",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      484.67,
+      262.56,
+      506.6,
+      276.31
+    ],
+    "label": "Recent bus video",
+    "key": "radio22_Group33",
+    "kind": "radio",
+    "group": "radio22_Group33",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.09,
+      263.07,
+      548.02,
+      276.82
+    ],
+    "label": "Recent bus video",
+    "key": "radio22_Group33",
+    "kind": "radio",
+    "group": "radio22_Group33",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      484.85,
+      279.44,
+      506.78,
+      293.18
+    ],
+    "label": "Prior event history",
+    "key": "radio22_Group34",
+    "kind": "radio",
+    "group": "radio22_Group34",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.09,
+      280.09,
+      548.02,
+      293.84
+    ],
+    "label": "Prior event history",
+    "key": "radio22_Group34",
+    "kind": "radio",
+    "group": "radio22_Group34",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      140.97,
+      295.89,
+      414.93,
+      312.08
+    ],
+    "label": "Injury, or Event History?",
+    "key": "p22_485",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      484.49,
+      296.96,
+      506.42,
+      310.71
+    ],
+    "label": "Other evidence",
+    "key": "radio22_Group35",
+    "kind": "radio",
+    "group": "radio22_Group35",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.13,
+      297.8,
+      548.05,
+      311.55
+    ],
+    "label": "Other evidence",
+    "key": "radio22_Group35",
+    "kind": "radio",
+    "group": "radio22_Group35",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      484.74,
+      315.0,
+      506.67,
+      328.74
+    ],
+    "label": "Discussed event",
+    "key": "radio22_Group36",
+    "kind": "radio",
+    "group": "radio22_Group36",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.49,
+      315.62,
+      548.42,
+      329.36
+    ],
+    "label": "Discussed event",
+    "key": "radio22_Group36",
+    "kind": "radio",
+    "group": "radio22_Group36",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      484.67,
+      333.47,
+      506.6,
+      347.22
+    ],
+    "label": "Demonstrated behavior",
+    "key": "radio22_Group37",
+    "kind": "radio",
+    "group": "radio22_Group37",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      526.2,
+      334.09,
+      548.13,
+      347.84
+    ],
+    "label": "Demonstrated behavior",
+    "key": "radio22_Group37",
+    "kind": "radio",
+    "group": "radio22_Group37",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      192.44,
+      366.98,
+      218.18,
+      389.02
+    ],
+    "label": "Assessment",
+    "key": "radio22_Group1973",
+    "kind": "radio",
+    "group": "radio22_Group1973",
+    "opt": "Cannot do"
+  },
+  {
+    "page": 22,
+    "rect": [
+      264.98,
+      366.98,
+      290.73,
+      389.02
+    ],
+    "label": "Assessment",
+    "key": "radio22_Group1973",
+    "kind": "radio",
+    "group": "radio22_Group1973",
+    "opt": "Did not do"
+  },
+  {
+    "page": 22,
+    "rect": [
+      36.03,
+      403.05,
+      575.84,
+      414.46
+    ],
+    "label": "Brief description of collision, injury or event (line 9)",
+    "key": "p22_494",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      35.6,
+      416.74,
+      575.84,
+      432.94
+    ],
+    "label": "Brief description of collision, injury or event (line 0)",
+    "key": "p22_495",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      35.6,
+      435.34,
+      575.84,
+      451.54
+    ],
+    "label": "Brief description of collision, injury or event (line 1)",
+    "key": "p22_496",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      228.32,
+      452.14,
+      323.6,
+      468.34
+    ],
+    "label": "Date_2 (row 452, column 228)",
+    "key": "p22_497",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      395.13,
+      505.86,
+      415.64,
+      525.05
+    ],
+    "label": "Enhancement training",
+    "key": "radio22_Group25",
+    "kind": "radio",
+    "group": "radio22_Group25",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      351.93,
+      505.96,
+      372.44,
+      525.16
+    ],
+    "label": "Enhancement training",
+    "key": "radio22_Group25",
+    "kind": "radio",
+    "group": "radio22_Group25",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      491.96,
+      510.58,
+      575.84,
+      526.78
+    ],
+    "label": "Yes No Date:",
+    "key": "p22_500",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      355.27,
+      558.29,
+      375.78,
+      577.49
+    ],
+    "label": "Demonstrated desired behavior",
+    "key": "radio22_Group26",
+    "kind": "radio",
+    "group": "radio22_Group26",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      395.27,
+      558.36,
+      415.78,
+      577.56
+    ],
+    "label": "Demonstrated desired behavior",
+    "key": "radio22_Group26",
+    "kind": "radio",
+    "group": "radio22_Group26",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      491.84,
+      559.78,
+      575.72,
+      575.98
+    ],
+    "label": "Yes No Date:",
+    "key": "p22_503",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      395.64,
+      584.69,
+      416.15,
+      603.89
+    ],
+    "label": "Described desired behavior",
+    "key": "radio22_Group27",
+    "kind": "radio",
+    "group": "radio22_Group27",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      354.98,
+      585.05,
+      375.49,
+      604.26
+    ],
+    "label": "Described desired behavior",
+    "key": "radio22_Group27",
+    "kind": "radio",
+    "group": "radio22_Group27",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      335.05,
+      617.05,
+      355.56,
+      636.26
+    ],
+    "label": "Obtained employee commitment",
+    "key": "commitment",
+    "kind": "radio",
+    "group": "commitment",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      293.02,
+      617.35,
+      313.53,
+      636.55
+    ],
+    "label": "Obtained employee commitment",
+    "key": "commitment",
+    "kind": "radio",
+    "group": "commitment",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      490.28,
+      635.5,
+      575.0,
+      651.7
+    ],
+    "label": "Yes No Date(s):",
+    "key": "p22_508",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      354.33,
+      639.16,
+      374.84,
+      658.36
+    ],
+    "label": "Followed up with observations",
+    "key": "observations",
+    "kind": "radio",
+    "group": "observations",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      394.11,
+      639.67,
+      414.62,
+      658.87
+    ],
+    "label": "Followed up with observations",
+    "key": "observations",
+    "kind": "radio",
+    "group": "observations",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      490.28,
+      652.42,
+      575.0,
+      665.86
+    ],
+    "label": "Date(s):",
+    "key": "p22_511",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      355.42,
+      677.13,
+      375.93,
+      696.33
+    ],
+    "label": "Positive reinforcement",
+    "key": "radio22_Group29",
+    "kind": "radio",
+    "group": "radio22_Group29",
+    "opt": "Yes"
+  },
+  {
+    "page": 22,
+    "rect": [
+      394.98,
+      677.85,
+      415.49,
+      697.06
+    ],
+    "label": "Positive reinforcement",
+    "key": "radio22_Group29",
+    "kind": "radio",
+    "group": "radio22_Group29",
+    "opt": "No"
+  },
+  {
+    "page": 22,
+    "rect": [
+      491.48,
+      678.22,
+      575.72,
+      694.42
+    ],
+    "label": "Yes No Date(s):",
+    "key": "p22_514",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      491.48,
+      695.02,
+      575.72,
+      709.3
+    ],
+    "label": "Date(s):",
+    "key": "p22_515",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 22,
+    "rect": [
+      215.84,
+      699.94,
+      304.76,
+      716.14
+    ],
+    "label": "behavior?",
+    "key": "p22_516",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      248,
+      104,
+      326,
+      120
+    ],
+    "label": "Vehicle event number / VI",
+    "key": "eventVI",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 1,
+    "rect": [
+      344,
+      104,
+      485,
+      120
+    ],
+    "label": "OJI number",
+    "key": "eventOJI",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 6,
+    "rect": [
+      151,
+      687,
+      353,
+      710
+    ],
+    "label": "Operator signature (typed)",
+    "key": "operatorSignature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      225,
+      57,
+      582,
+      74
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      171,
+      103,
+      315,
+      121
+    ],
+    "label": "Courtesy card · Name",
+    "key": "card4_Name",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      319,
+      103,
+      399,
+      121
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      405,
+      103,
+      581,
+      121
+    ],
+    "label": "Courtesy card · Signature",
+    "key": "card4_Signature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      171,
+      134,
+      386,
+      151
+    ],
+    "label": "Courtesy card · Phone",
+    "key": "card4_Phone",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      171,
+      164,
+      386,
+      181
+    ],
+    "label": "Courtesy card · Address",
+    "key": "card4_Address",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      171,
+      195,
+      386,
+      212
+    ],
+    "label": "Courtesy card · City / state / ZIP",
+    "key": "card4_City / state / ZIP",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      171,
+      227,
+      581,
+      244
+    ],
+    "label": "Courtesy card · Email",
+    "key": "card4_Email",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 4,
+    "rect": [
+      7,
+      509,
+      435,
+      763
+    ],
+    "label": "Courtesy card · Additional comments",
+    "key": "card4_Additional comments",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      225,
+      57,
+      582,
+      74
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      171,
+      103,
+      315,
+      121
+    ],
+    "label": "Courtesy card · Name",
+    "key": "card5_Name",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      319,
+      103,
+      399,
+      121
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      405,
+      103,
+      581,
+      121
+    ],
+    "label": "Courtesy card · Signature",
+    "key": "card5_Signature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      171,
+      134,
+      386,
+      151
+    ],
+    "label": "Courtesy card · Phone",
+    "key": "card5_Phone",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      171,
+      164,
+      386,
+      181
+    ],
+    "label": "Courtesy card · Address",
+    "key": "card5_Address",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      171,
+      195,
+      386,
+      212
+    ],
+    "label": "Courtesy card · City / state / ZIP",
+    "key": "card5_City / state / ZIP",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      171,
+      227,
+      581,
+      244
+    ],
+    "label": "Courtesy card · Email",
+    "key": "card5_Email",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 5,
+    "rect": [
+      7,
+      509,
+      435,
+      763
+    ],
+    "label": "Courtesy card · Additional comments",
+    "key": "card5_Additional comments",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      105,
+      395,
+      117
+    ],
+    "label": "Location / division name",
+    "key": "division",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      405,
+      105,
+      555,
+      117
+    ],
+    "label": "Incident date",
+    "key": "date",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      129,
+      395,
+      151
+    ],
+    "label": "Incident location",
+    "key": "location",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      407,
+      132,
+      550,
+      151
+    ],
+    "label": "Incident time",
+    "key": "time",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      160,
+      395,
+      172
+    ],
+    "label": "Operator / employee name",
+    "key": "employee",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      405,
+      160,
+      555,
+      172
+    ],
+    "label": "Employee ID",
+    "key": "employeeId",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      483,
+      555,
+      516
+    ],
+    "label": "Why performance can be discounted",
+    "key": "discountReason",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      538,
+      485,
+      550
+    ],
+    "label": "Other SS employee explanation",
+    "key": "otherSS",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      635,
+      555,
+      662
+    ],
+    "label": "Reason for delay",
+    "key": "delayReason",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      696,
+      555,
+      710
+    ],
+    "label": "Collection site location",
+    "key": "collectionSite",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      724,
+      330,
+      739
+    ],
+    "label": "Transported by",
+    "key": "transportedBy",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      335,
+      724,
+      555,
+      739
+    ],
+    "label": "Time transported",
+    "key": "transportTime",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      40,
+      769,
+      235,
+      786
+    ],
+    "label": "Form completed by",
+    "key": "completedBy",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      242,
+      769,
+      450,
+      786
+    ],
+    "label": "Signature",
+    "key": "completedSignature",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      456,
+      769,
+      555,
+      786
+    ],
+    "label": "Date",
+    "key": "completedDate",
+    "kind": "text",
+    "group": null,
+    "opt": null
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      212,
+      522,
+      230
+    ],
+    "label": "Fatality",
+    "key": "fta0",
+    "kind": "radio",
+    "group": "fta0",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      212,
+      559,
+      230
+    ],
+    "label": "Fatality",
+    "key": "fta0",
+    "kind": "radio",
+    "group": "fta0",
+    "opt": "No"
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      307,
+      522,
+      325
+    ],
+    "label": "Immediate medical treatment away from scene",
+    "key": "fta1",
+    "kind": "radio",
+    "group": "fta1",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      307,
+      559,
+      325
+    ],
+    "label": "Immediate medical treatment away from scene",
+    "key": "fta1",
+    "kind": "radio",
+    "group": "fta1",
+    "opt": "No"
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      347,
+      522,
+      365
+    ],
+    "label": "Disabling damage requiring tow",
+    "key": "fta2",
+    "kind": "radio",
+    "group": "fta2",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      347,
+      559,
+      365
+    ],
+    "label": "Disabling damage requiring tow",
+    "key": "fta2",
+    "kind": "radio",
+    "group": "fta2",
+    "opt": "No"
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      414,
+      522,
+      432
+    ],
+    "label": "Employee performance completely discounted",
+    "key": "fta3",
+    "kind": "radio",
+    "group": "fta3",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      414,
+      559,
+      432
+    ],
+    "label": "Employee performance completely discounted",
+    "key": "fta3",
+    "kind": "radio",
+    "group": "fta3",
+    "opt": "No"
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      527,
+      522,
+      545
+    ],
+    "label": "Other safety-sensitive employee contributed",
+    "key": "fta4",
+    "kind": "radio",
+    "group": "fta4",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      527,
+      559,
+      545
+    ],
+    "label": "Other safety-sensitive employee contributed",
+    "key": "fta4",
+    "kind": "radio",
+    "group": "fta4",
+    "opt": "No"
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      554,
+      522,
+      572
+    ],
+    "label": "Alcohol test within 2 hours",
+    "key": "fta5",
+    "kind": "radio",
+    "group": "fta5",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      554,
+      559,
+      572
+    ],
+    "label": "Alcohol test within 2 hours",
+    "key": "fta5",
+    "kind": "radio",
+    "group": "fta5",
+    "opt": "No"
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      578,
+      522,
+      596
+    ],
+    "label": "Alcohol test within 8 hours",
+    "key": "fta6",
+    "kind": "radio",
+    "group": "fta6",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      578,
+      559,
+      596
+    ],
+    "label": "Alcohol test within 8 hours",
+    "key": "fta6",
+    "kind": "radio",
+    "group": "fta6",
+    "opt": "No"
+  },
+  {
+    "page": 21,
+    "rect": [
+      491,
+      600,
+      522,
+      618
+    ],
+    "label": "Drug test within 32 hours",
+    "key": "fta7",
+    "kind": "radio",
+    "group": "fta7",
+    "opt": "Yes"
+  },
+  {
+    "page": 21,
+    "rect": [
+      528,
+      600,
+      559,
+      618
+    ],
+    "label": "Drug test within 32 hours",
+    "key": "fta7",
+    "kind": "radio",
+    "group": "fta7",
+    "opt": "No"
+  }
+]
